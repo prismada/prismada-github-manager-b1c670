@@ -1,0 +1,8 @@
+{
+  "name": "Prismada GitHub Manager",
+  "tagline": "Safely manage GitHub repositories for prismada organization",
+  "example": "List all repositories in the prismada organization",
+  "buttonText": "Search",
+  "workingText": "Searching...",
+  "statusText": "Prismada GitHub Manager is working..."
+}
